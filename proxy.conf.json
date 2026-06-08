@@ -1,0 +1,16 @@
+{
+    "/api": {
+      "target": "https://resultadosegundavuelta.onpe.gob.pe",
+      "secure": true,
+      "changeOrigin": true,
+      "pathRewrite": { "^/api": "" },
+      "logLevel": "debug"
+    },
+    "headers": {
+      "referer": "https://resultadosegundavuelta.onpe.gob.pe/main/resumen",
+      "origin": "https://resultadosegundavuelta.onpe.gob.pe"
+    },
+    
+    "logLevel": "debug"
+  }
+
